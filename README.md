@@ -1,2 +1,1 @@
-\# My First Repository - MAIN VERSION
-
+# My First Repository - Resolved
