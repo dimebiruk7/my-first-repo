@@ -1,0 +1,8 @@
+flowchart TD
+    Start([Start]) --> Enter[Enter Credentials]
+    Enter --> Validate[Validate Credentials]
+    Validate --> Decision{Are credentials correct?}
+    Decision -->|Yes| Dashboard[Access Dashboard]
+    Decision -->|No| Error[Display Error Message]
+    Dashboard --> End([End])
+    Error --> End
